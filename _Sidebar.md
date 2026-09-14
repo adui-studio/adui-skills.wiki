@@ -3,6 +3,7 @@
 - [[首页|Home]]
 - [[使用指南|Usage]]
 - [[Profile 一键安装器|Profile-Installer]]
+- [[skills.sh 每周分类排行|Weekly-Skills-Ranking]]
 
 ## 工程体系
 

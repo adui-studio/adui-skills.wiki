@@ -15,6 +15,7 @@ ADui Skills Pack is a maintainable collection of AI Coding / Agent Skills for fu
 
 - [[Usage|Usage-EN]]
 - [[Profile Installer|Profile-Installer-EN]]
+- [[Weekly skills.sh Ranking|Weekly-Skills-Ranking-EN]]
 - [[Architecture|Architecture-EN]]
 - [[Feature Development|Development-EN]]
 - [[Maintenance|Maintenance-EN]]

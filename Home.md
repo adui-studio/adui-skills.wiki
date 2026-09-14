@@ -15,6 +15,7 @@ ADui Skills Pack 是面向 AI Coding / Agent 开发的可维护 Skills 集合，
 
 - [[使用指南|Usage]]
 - [[Profile 一键安装器|Profile-Installer]]
+- [[skills.sh 每周分类排行|Weekly-Skills-Ranking]]
 - [[总体架构|Architecture]]
 - [[功能开发规范|Development]]
 - [[维护与每周更新|Maintenance]]
