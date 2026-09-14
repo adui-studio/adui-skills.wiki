@@ -11,9 +11,9 @@
 ## 本周建议追加
 
 - **Vue**：`antfu/skills@vue` — 33,721 installs / 5,879 stars / audit: pass
-- **Next.js**：`affaan-m/ecc@nextjs-turbopack` — 8,862 installs / 258,046 stars / audit: pass
+- **Next.js**：`affaan-m/ecc@nextjs-turbopack` — 8,862 installs / 258,049 stars / audit: pass
 - **设计 / UI**：`nextlevelbuilder/ui-ux-pro-max-skill@ckm:design-system` — 32,869 installs / 127,509 stars / audit: unknown
-- **Agent 工作流**：`addyosmani/agent-skills@git-workflow-and-versioning` — 32,430 installs / 94,204 stars / audit: warn
+- **Agent 工作流**：`addyosmani/agent-skills@git-workflow-and-versioning` — 32,430 installs / 94,204 stars / audit: unknown
 
 ## 分类排行
 
@@ -49,7 +49,7 @@
 | ---: | --- | --- | ---: | ---: | --- | --- |
 | 1 | [clerk-nextjs-patterns](https://skills.sh/clerk/skills/clerk-nextjs-patterns) | `clerk/skills` | 43,393 | 72 | pass | stars-below-threshold |
 | 2 | [nextjs-app-router-patterns](https://skills.sh/wshobson/agents/nextjs-app-router-patterns) | `wshobson/agents` | 29,788 | 39,639 | pass | already-selected |
-| 3 | [nextjs-turbopack](https://skills.sh/affaan-m/ecc/nextjs-turbopack) | `affaan-m/ecc` | 8,862 | 258,046 | pass | 本周候选 |
+| 3 | [nextjs-turbopack](https://skills.sh/affaan-m/ecc/nextjs-turbopack) | `affaan-m/ecc` | 8,862 | 258,049 | pass | 本周候选 |
 | 4 | [nextjs-on-cloudflare](https://skills.sh/cloudflare/skills/nextjs-on-cloudflare) | `cloudflare/skills` | 7,496 | 2,830 | warn |  |
 | 5 | [nextjs-supabase-auth](https://skills.sh/sickn33/agentic-awesome-skills/nextjs-supabase-auth) | `sickn33/agentic-awesome-skills` | 6,428 | 46,389 | pass |  |
 
@@ -59,7 +59,7 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 631,904 | 31,180 | unknown | already-selected |
+| 1 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 631,904 | 31,183 | unknown | already-selected |
 | 2 | [ckm:design-system](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:design-system) | `nextlevelbuilder/ui-ux-pro-max-skill` | 32,869 | 127,509 | unknown | 本周候选 |
 | 3 | [ckm:design](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:design) | `nextlevelbuilder/ui-ux-pro-max-skill` | 32,570 | 127,509 | unknown |  |
 | 4 | [ckm:banner-design](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ckm:banner-design) | `nextlevelbuilder/ui-ux-pro-max-skill` | 32,043 | 127,509 | unknown |  |
@@ -83,11 +83,11 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [google-agents-cli-workflow](https://skills.sh/google/agents-cli/google-agents-cli-workflow) | `google/agents-cli` | 220,419 | 5,925 | warn | already-selected |
-| 2 | [git-workflow-and-versioning](https://skills.sh/addyosmani/agent-skills/git-workflow-and-versioning) | `addyosmani/agent-skills` | 32,430 | 94,204 | warn | 本周候选 |
-| 3 | [git-advanced-workflows](https://skills.sh/wshobson/agents/git-advanced-workflows) | `wshobson/agents` | 17,784 | 39,639 | warn |  |
-| 4 | [workflow-orchestration-patterns](https://skills.sh/wshobson/agents/workflow-orchestration-patterns) | `wshobson/agents` | 10,899 | 39,639 | pass |  |
-| 5 | [gitops-workflow](https://skills.sh/wshobson/agents/gitops-workflow) | `wshobson/agents` | 10,353 | 39,639 | blocked |  |
+| 1 | [google-agents-cli-workflow](https://skills.sh/google/agents-cli/google-agents-cli-workflow) | `google/agents-cli` | 220,419 | 5,925 | unknown | already-selected |
+| 2 | [git-workflow-and-versioning](https://skills.sh/addyosmani/agent-skills/git-workflow-and-versioning) | `addyosmani/agent-skills` | 32,430 | 94,204 | unknown | 本周候选 |
+| 3 | [git-advanced-workflows](https://skills.sh/wshobson/agents/git-advanced-workflows) | `wshobson/agents` | 17,784 | 39,639 | unknown |  |
+| 4 | [workflow-orchestration-patterns](https://skills.sh/wshobson/agents/workflow-orchestration-patterns) | `wshobson/agents` | 10,899 | 39,639 | unknown |  |
+| 5 | [gitops-workflow](https://skills.sh/wshobson/agents/gitops-workflow) | `wshobson/agents` | 10,353 | 39,639 | unknown |  |
 
 ### 数据库
 
@@ -95,11 +95,11 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [prisma-database-setup](https://skills.sh/prisma/skills/prisma-database-setup) | `prisma/skills` | 284,314 | 57 | pass | stars-below-threshold |
-| 2 | [prisma-postgres](https://skills.sh/prisma/skills/prisma-postgres) | `prisma/skills` | 277,394 | 57 | warn | stars-below-threshold |
-| 3 | [prisma-postgres-setup](https://skills.sh/prisma/skills/prisma-postgres-setup) | `prisma/skills` | 271,712 | 57 | blocked | stars-below-threshold |
-| 4 | [database](https://skills.sh/sickn33/agentic-awesome-skills/database) | `sickn33/agentic-awesome-skills` | 268 | 46,389 | pass | installs-below-threshold |
-| 5 | [neon-serverless-postgres](https://skills.sh/bobmatnyc/claude-mpm-skills/neon-serverless-postgres) | `bobmatnyc/claude-mpm-skills` | 157 | 75 | warn | installs-below-threshold |
+| 1 | [prisma-database-setup](https://skills.sh/prisma/skills/prisma-database-setup) | `prisma/skills` | 284,314 | 57 | unknown | stars-below-threshold |
+| 2 | [prisma-postgres](https://skills.sh/prisma/skills/prisma-postgres) | `prisma/skills` | 277,394 | 57 | unknown | stars-below-threshold |
+| 3 | [prisma-postgres-setup](https://skills.sh/prisma/skills/prisma-postgres-setup) | `prisma/skills` | 271,712 | 57 | unknown | stars-below-threshold |
+| 4 | [database](https://skills.sh/sickn33/agentic-awesome-skills/database) | `sickn33/agentic-awesome-skills` | 268 | 46,389 | unknown | installs-below-threshold |
+| 5 | [neon-serverless-postgres](https://skills.sh/bobmatnyc/claude-mpm-skills/neon-serverless-postgres) | `bobmatnyc/claude-mpm-skills` | 157 | 75 | unknown | installs-below-threshold |
 
 ### 测试
 
@@ -119,11 +119,11 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [extension-backend](https://skills.sh/quangpl/browser-extension-skills/extension-backend) | `quangpl/browser-extension-skills` | 128 | 51 | unknown | installs-below-threshold |
-| 2 | [nestjs](https://skills.sh/alexander-danilenko/cortex-ai-skills/nestjs) | `alexander-danilenko/cortex-ai-skills` | 55 | 15 | unknown | installs-below-threshold |
-| 3 | [nestjs-best-practices](https://skills.sh/xirothedev/skills/nestjs-best-practices) | `xirothedev/skills` | 29 | 2 | unknown | installs-below-threshold |
-| 4 | [backend](https://skills.sh/redis/redisinsight/backend) | `redis/redisinsight` | 15 | 8,835 | unknown | installs-below-threshold |
-| 5 | [nestjs-expert](https://skills.sh/thesaifalitai/claude-setup/nestjs-expert) | `thesaifalitai/claude-setup` | 13 | 8 | unknown | installs-below-threshold |
+| 1 | [extension-backend](https://skills.sh/quangpl/browser-extension-skills/extension-backend) | `quangpl/browser-extension-skills` | 128 | 51 | warn | installs-below-threshold |
+| 2 | [nestjs](https://skills.sh/alexander-danilenko/cortex-ai-skills/nestjs) | `alexander-danilenko/cortex-ai-skills` | 55 | 15 | pass | installs-below-threshold |
+| 3 | [nestjs-best-practices](https://skills.sh/xirothedev/skills/nestjs-best-practices) | `xirothedev/skills` | 29 | 2 | pass | installs-below-threshold |
+| 4 | [backend](https://skills.sh/redis/redisinsight/backend) | `redis/redisinsight` | 15 | 8,835 | pass | installs-below-threshold |
+| 5 | [nestjs-expert](https://skills.sh/thesaifalitai/claude-setup/nestjs-expert) | `thesaifalitai/claude-setup` | 13 | 8 | pass | installs-below-threshold |
 
 ### Git / 交付
 
@@ -143,11 +143,11 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [threejs-webgl](https://skills.sh/freshtechbro/claudedesignskills/threejs-webgl) | `freshtechbro/claudedesignskills` | 3,636 | 895 | warn | installs-below-threshold |
-| 2 | [threejs](https://skills.sh/nexu-io/open-design/threejs) | `nexu-io/open-design` | 2,965 | 96,081 | warn | installs-below-threshold |
-| 3 | [webgpu](https://skills.sh/cazala/webgpu-skill/webgpu) | `cazala/webgpu-skill` | 799 | 31 | warn | installs-below-threshold |
-| 4 | [threejs-renderers](https://skills.sh/full-stack-skills/threejs-skills/threejs-renderers) | `full-stack-skills/threejs-skills` | 208 | 5 | pass | installs-below-threshold |
-| 5 | [threejs-node-tsl](https://skills.sh/full-stack-skills/threejs-skills/threejs-node-tsl) | `full-stack-skills/threejs-skills` | 198 | 5 | pass | installs-below-threshold |
+| 1 | [threejs-webgl](https://skills.sh/freshtechbro/claudedesignskills/threejs-webgl) | `freshtechbro/claudedesignskills` | 3,636 | 895 | unknown | installs-below-threshold |
+| 2 | [threejs](https://skills.sh/nexu-io/open-design/threejs) | `nexu-io/open-design` | 2,965 | 96,082 | unknown | installs-below-threshold |
+| 3 | [webgpu](https://skills.sh/cazala/webgpu-skill/webgpu) | `cazala/webgpu-skill` | 799 | 31 | unknown | installs-below-threshold |
+| 4 | [threejs-renderers](https://skills.sh/full-stack-skills/threejs-skills/threejs-renderers) | `full-stack-skills/threejs-skills` | 208 | 5 | unknown | installs-below-threshold |
+| 5 | [threejs-node-tsl](https://skills.sh/full-stack-skills/threejs-skills/threejs-node-tsl) | `full-stack-skills/threejs-skills` | 198 | 5 | unknown | installs-below-threshold |
 
 ### 工程化
 
@@ -155,11 +155,11 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [vite](https://skills.sh/antfu/skills/vite) | `antfu/skills` | 35,414 | 5,879 | pass | already-selected |
-| 2 | [building-tools](https://skills.sh/celigo/ai/building-tools) | `celigo/ai` | 1,100 | 4 | pass | installs-below-threshold |
-| 3 | [vite-plus](https://skills.sh/maddhruv/absolute/vite-plus) | `maddhruv/absolute` | 199 | 212 | blocked | installs-below-threshold |
-| 4 | [vite](https://skills.sh/hairyf/skills/vite) | `hairyf/skills` | 178 | 25 | pass | already-selected |
-| 5 | [unlayer-custom-tools](https://skills.sh/unlayer/unlayer-skills/unlayer-custom-tools) | `unlayer/unlayer-skills` | 122 | 13 | pass | installs-below-threshold |
+| 1 | [vite](https://skills.sh/antfu/skills/vite) | `antfu/skills` | 35,414 | 5,879 | unknown | already-selected |
+| 2 | [building-tools](https://skills.sh/celigo/ai/building-tools) | `celigo/ai` | 1,100 | 4 | unknown | installs-below-threshold |
+| 3 | [vite-plus](https://skills.sh/maddhruv/absolute/vite-plus) | `maddhruv/absolute` | 199 | 212 | unknown | installs-below-threshold |
+| 4 | [vite](https://skills.sh/hairyf/skills/vite) | `hairyf/skills` | 178 | 25 | unknown | already-selected |
+| 5 | [unlayer-custom-tools](https://skills.sh/unlayer/unlayer-skills/unlayer-custom-tools) | `unlayer/unlayer-skills` | 122 | 13 | unknown | installs-below-threshold |
 
 ## Pack 同步说明
 
