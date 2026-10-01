@@ -1,6 +1,6 @@
 # skills.sh 每周分类排行与 Pack 候选
 
-- 日期：2026-09-30
+- 日期：2026-10-01
 - Pack：https://www.skills.sh/p/DCh7RQegkqCXcXn8
 - Pack 当前可读取 Skill 数：7
 - 本次新增候选：14
@@ -10,20 +10,20 @@
 
 ## 本周建议追加
 
-- **前端**：`leonxlnx/taste-skill@minimalist-ui` — 362,256 installs / 91,302 stars / audit: pass
-- **React**：`wshobson/agents@react-state-management` — 14,387 installs / 40,096 stars / audit: pass
-- **Vue**：`giuseppe-trisciuoglio/developer-kit@tailwind-css-patterns` — 17,037 installs / 349 stars / audit: pass
-- **Next.js**：`googleworkspace/cli@gws-calendar-agenda` — 46,905 installs / 31,209 stars / audit: unknown
-- **设计 / UI**：`obra/superpowers@brainstorming` — 381,120 installs / 293,070 stars / audit: unknown
-- **UX**：`mattpocock/skills@teach` — 728,743 installs / 272,236 stars / audit: unknown
-- **移动端**：`leonxlnx/taste-skill@imagegen-frontend-mobile` — 315,937 installs / 91,302 stars / audit: unknown
-- **Agent 工作流**：`mattpocock/skills@code-review` — 638,005 installs / 272,236 stars / audit: unknown
-- **数据库**：`addyosmani/agent-skills@deprecation-and-migration` — 39,647 installs / 99,978 stars / audit: pass
-- **测试**：`obra/superpowers@finishing-a-development-branch` — 198,708 installs / 293,070 stars / audit: pass
-- **后端 / API**：`microsoft/azure-skills@azure-aigateway` — 608,431 installs / 1,513 stars / audit: warn
-- **Git / 交付**：`lllllllama/rigorpilot-skills@minimal-run-and-audit` — 450,102 installs / 496 stars / audit: unknown
-- **3D / GPU**：`anthropics/skills@algorithmic-art` — 83,487 installs / 179,040 stars / audit: unknown
-- **工程化**：`antfu/skills@vitepress` — 11,515 installs / 5,930 stars / audit: unknown
+- **前端**：`leonxlnx/taste-skill@minimalist-ui` — 365,624 installs / 91,588 stars / audit: pass
+- **React**：`wshobson/agents@react-state-management` — 14,487 installs / 40,124 stars / audit: pass
+- **Vue**：`giuseppe-trisciuoglio/developer-kit@tailwind-css-patterns` — 17,102 installs / 351 stars / audit: pass
+- **Next.js**：`googleworkspace/cli@gws-calendar-agenda` — 47,112 installs / 31,218 stars / audit: unknown
+- **设计 / UI**：`obra/superpowers@brainstorming` — 382,175 installs / 293,530 stars / audit: unknown
+- **UX**：`mattpocock/skills@teach` — 734,095 installs / 273,137 stars / audit: unknown
+- **移动端**：`leonxlnx/taste-skill@imagegen-frontend-mobile` — 318,920 installs / 91,588 stars / audit: pass
+- **Agent 工作流**：`microsoft/azure-skills@microsoft-foundry` — 622,995 installs / 1,517 stars / audit: warn
+- **数据库**：`addyosmani/agent-skills@deprecation-and-migration` — 40,192 installs / 100,193 stars / audit: pass
+- **测试**：`obra/superpowers@finishing-a-development-branch` — 199,627 installs / 293,531 stars / audit: pass
+- **后端 / API**：`microsoft/azure-skills@azure-aigateway` — 610,817 installs / 1,517 stars / audit: unknown
+- **Git / 交付**：`mattpocock/skills@to-spec` — 587,014 installs / 273,137 stars / audit: unknown
+- **3D / GPU**：`anthropics/skills@algorithmic-art` — 83,879 installs / 179,211 stars / audit: unknown
+- **工程化**：`antfu/skills@vitepress` — 11,554 installs / 5,930 stars / audit: pass
 
 ## 分类排行
 
@@ -33,16 +33,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [improve-codebase-architecture](https://skills.sh/mattpocock/skills/improve-codebase-architecture) | `mattpocock/skills` | 1,014,742 | 272,236 | warn | already-selected |
-| 2 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 936,010 | 179,040 | pass | already-selected |
-| 3 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 679,942 | 31,736 | warn | already-selected |
-| 4 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 646,113 | 0 | unknown | stars-below-threshold |
-| 5 | [design-taste-frontend](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend) | `leonxlnx/taste-skill` | 538,332 | 91,302 | pass | already-selected |
-| 6 | [ui-ux-pro-max](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | `nextlevelbuilder/ui-ux-pro-max-skill` | 375,918 | 131,689 | pass | already-selected |
-| 7 | [minimalist-ui](https://skills.sh/leonxlnx/taste-skill/minimalist-ui) | `leonxlnx/taste-skill` | 362,256 | 91,302 | pass | 本周候选 |
-| 8 | [gpt-taste](https://skills.sh/leonxlnx/taste-skill/gpt-taste) | `leonxlnx/taste-skill` | 339,411 | 91,302 | pass |  |
-| 9 | [image-to-code](https://skills.sh/leonxlnx/taste-skill/image-to-code) | `leonxlnx/taste-skill` | 324,948 | 91,302 | pass |  |
-| 10 | [imagegen-frontend-web](https://skills.sh/leonxlnx/taste-skill/imagegen-frontend-web) | `leonxlnx/taste-skill` | 321,742 | 91,302 | pass |  |
+| 1 | [improve-codebase-architecture](https://skills.sh/mattpocock/skills/improve-codebase-architecture) | `mattpocock/skills` | 1,021,557 | 273,135 | warn | already-selected |
+| 2 | [tdd](https://skills.sh/mattpocock/skills/tdd) | `mattpocock/skills` | 992,620 | 273,135 | pass | already-selected |
+| 3 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 940,095 | 179,211 | pass | already-selected |
+| 4 | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | `vercel-labs/agent-browser` | 917,501 | 43,417 | blocked | already-selected |
+| 5 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 686,259 | 31,773 | warn | already-selected |
+| 6 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 648,607 | 0 | unknown | stars-below-threshold |
+| 7 | [design-taste-frontend](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend) | `leonxlnx/taste-skill` | 543,269 | 91,588 | pass | already-selected |
+| 8 | [minimalist-ui](https://skills.sh/leonxlnx/taste-skill/minimalist-ui) | `leonxlnx/taste-skill` | 365,624 | 91,588 | pass | 本周候选 |
+| 9 | [gpt-taste](https://skills.sh/leonxlnx/taste-skill/gpt-taste) | `leonxlnx/taste-skill` | 342,658 | 91,588 | pass |  |
+| 10 | [image-to-code](https://skills.sh/leonxlnx/taste-skill/image-to-code) | `leonxlnx/taste-skill` | 328,105 | 91,588 | pass |  |
 
 ### React
 
@@ -50,16 +50,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [tdd](https://skills.sh/mattpocock/skills/tdd) | `mattpocock/skills` | 985,251 | 272,236 | pass | already-selected |
-| 2 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 754,745 | 31,736 | pass | already-selected |
-| 3 | [lark-event](https://skills.sh/open.feishu.cn/lark-event) | `open.feishu.cn` | 735,315 | 0 | unknown | stars-below-threshold |
-| 4 | [hyperframes-creative](https://skills.sh/heygen-com/hyperframes/hyperframes-creative) | `heygen-com/hyperframes` | 555,683 | 54,306 | warn | already-selected |
-| 5 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 137,070 | 31,736 | pass | already-selected |
-| 6 | [gsap-react](https://skills.sh/greensock/gsap-skills/gsap-react) | `greensock/gsap-skills` | 54,024 | 15,819 | pass | already-selected |
-| 7 | [react:components](https://skills.sh/google-labs-code/stitch-skills/reactcomponents) | `google-labs-code/stitch-skills` | 50,726 | 8,400 | blocked | security-audit-blocked |
-| 8 | [clerk-react-patterns](https://skills.sh/clerk/skills/clerk-react-patterns) | `clerk/skills` | 18,152 | 83 | pass | stars-below-threshold |
-| 9 | [react-doctor](https://skills.sh/millionco/react-doctor/react-doctor) | `millionco/react-doctor` | 15,314 | 14,939 | blocked | security-audit-blocked |
-| 10 | [react-state-management](https://skills.sh/wshobson/agents/react-state-management) | `wshobson/agents` | 14,387 | 40,096 | pass | 本周候选 |
+| 1 | [tdd](https://skills.sh/mattpocock/skills/tdd) | `mattpocock/skills` | 992,620 | 273,136 | pass | already-selected |
+| 2 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 760,171 | 31,773 | pass | already-selected |
+| 3 | [lark-event](https://skills.sh/open.feishu.cn/lark-event) | `open.feishu.cn` | 737,785 | 0 | unknown | stars-below-threshold |
+| 4 | [hyperframes-creative](https://skills.sh/heygen-com/hyperframes/hyperframes-creative) | `heygen-com/hyperframes` | 567,635 | 54,836 | warn | already-selected |
+| 5 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 139,215 | 31,773 | pass | already-selected |
+| 6 | [gsap-react](https://skills.sh/greensock/gsap-skills/gsap-react) | `greensock/gsap-skills` | 54,402 | 15,841 | pass | already-selected |
+| 7 | [react:components](https://skills.sh/google-labs-code/stitch-skills/reactcomponents) | `google-labs-code/stitch-skills` | 50,727 | 8,408 | blocked | security-audit-blocked |
+| 8 | [clerk-react-patterns](https://skills.sh/clerk/skills/clerk-react-patterns) | `clerk/skills` | 18,221 | 83 | pass | stars-below-threshold |
+| 9 | [react-doctor](https://skills.sh/millionco/react-doctor/react-doctor) | `millionco/react-doctor` | 15,406 | 14,943 | blocked | security-audit-blocked |
+| 10 | [react-state-management](https://skills.sh/wshobson/agents/react-state-management) | `wshobson/agents` | 14,487 | 40,124 | pass | 本周候选 |
 
 ### Vue
 
@@ -67,16 +67,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 137,070 | 31,736 | pass | already-selected |
-| 2 | [gsap-core](https://skills.sh/greensock/gsap-skills/gsap-core) | `greensock/gsap-skills` | 60,941 | 15,819 | pass | already-selected |
-| 3 | [gsap-frameworks](https://skills.sh/greensock/gsap-skills/gsap-frameworks) | `greensock/gsap-skills` | 51,436 | 15,819 | pass | already-selected |
-| 4 | [vue-best-practices](https://skills.sh/vuejs-ai/skills/vue-best-practices) | `vuejs-ai/skills` | 39,951 | 2,874 | pass | already-selected |
-| 5 | [vue-debug-guides](https://skills.sh/vuejs-ai/skills/vue-debug-guides) | `vuejs-ai/skills` | 25,235 | 2,874 | warn | already-selected |
-| 6 | [pinia](https://skills.sh/antfu/skills/pinia) | `antfu/skills` | 18,805 | 5,930 | pass | already-selected |
-| 7 | [tailwind-css-patterns](https://skills.sh/giuseppe-trisciuoglio/developer-kit/tailwind-css-patterns) | `giuseppe-trisciuoglio/developer-kit` | 17,037 | 349 | pass | 本周候选 |
-| 8 | [vue-pinia-best-practices](https://skills.sh/vuejs-ai/skills/vue-pinia-best-practices) | `vuejs-ai/skills` | 15,426 | 2,874 | pass |  |
-| 9 | [slidev](https://skills.sh/antfu/skills/slidev) | `antfu/skills` | 14,042 | 5,930 | warn |  |
-| 10 | [vue-router-best-practices](https://skills.sh/vuejs-ai/skills/vue-router-best-practices) | `vuejs-ai/skills` | 13,436 | 2,874 | pass |  |
+| 1 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 139,215 | 31,773 | pass | already-selected |
+| 2 | [gsap-core](https://skills.sh/greensock/gsap-skills/gsap-core) | `greensock/gsap-skills` | 61,384 | 15,841 | pass | already-selected |
+| 3 | [gsap-frameworks](https://skills.sh/greensock/gsap-skills/gsap-frameworks) | `greensock/gsap-skills` | 51,771 | 15,841 | pass | already-selected |
+| 4 | [vue-best-practices](https://skills.sh/vuejs-ai/skills/vue-best-practices) | `vuejs-ai/skills` | 40,066 | 2,876 | pass | already-selected |
+| 5 | [vue-debug-guides](https://skills.sh/vuejs-ai/skills/vue-debug-guides) | `vuejs-ai/skills` | 25,291 | 2,876 | warn | already-selected |
+| 6 | [pinia](https://skills.sh/antfu/skills/pinia) | `antfu/skills` | 18,865 | 5,930 | pass | already-selected |
+| 7 | [tailwind-css-patterns](https://skills.sh/giuseppe-trisciuoglio/developer-kit/tailwind-css-patterns) | `giuseppe-trisciuoglio/developer-kit` | 17,102 | 351 | pass | 本周候选 |
+| 8 | [vue-pinia-best-practices](https://skills.sh/vuejs-ai/skills/vue-pinia-best-practices) | `vuejs-ai/skills` | 15,479 | 2,876 | pass |  |
+| 9 | [slidev](https://skills.sh/antfu/skills/slidev) | `antfu/skills` | 14,048 | 5,930 | warn |  |
+| 10 | [vue-router-best-practices](https://skills.sh/vuejs-ai/skills/vue-router-best-practices) | `vuejs-ai/skills` | 13,502 | 2,876 | pass |  |
 
 ### Next.js
 
@@ -84,16 +84,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 754,745 | 31,736 | pass | already-selected |
-| 2 | [prisma-compute](https://skills.sh/prisma/skills/prisma-compute) | `prisma/skills` | 305,969 | 66 | pass | stars-below-threshold |
-| 3 | [supabase](https://skills.sh/supabase/agent-skills/supabase) | `supabase/agent-skills` | 299,338 | 2,667 | unknown | already-selected |
-| 4 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 137,070 | 31,736 | pass | already-selected |
-| 5 | [vercel-optimize](https://skills.sh/vercel-labs/agent-skills/vercel-optimize) | `vercel-labs/agent-skills` | 84,720 | 31,736 | unknown | already-selected |
-| 6 | [three](https://skills.sh/heygen-com/hyperframes/three) | `heygen-com/hyperframes` | 71,610 | 54,306 | unknown | already-selected |
-| 7 | [fastify-best-practices](https://skills.sh/mcollina/skills/fastify-best-practices) | `mcollina/skills` | 60,566 | 1,943 | unknown | already-selected |
-| 8 | [gsap-react](https://skills.sh/greensock/gsap-skills/gsap-react) | `greensock/gsap-skills` | 54,024 | 15,819 | pass | already-selected |
-| 9 | [clerk-nextjs-patterns](https://skills.sh/clerk/skills/clerk-nextjs-patterns) | `clerk/skills` | 48,019 | 83 | unknown | stars-below-threshold |
-| 10 | [gws-calendar-agenda](https://skills.sh/googleworkspace/cli/gws-calendar-agenda) | `googleworkspace/cli` | 46,905 | 31,209 | unknown | 本周候选 |
+| 1 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 760,171 | 31,773 | pass | already-selected |
+| 2 | [prisma-compute](https://skills.sh/prisma/skills/prisma-compute) | `prisma/skills` | 308,773 | 66 | pass | stars-below-threshold |
+| 3 | [supabase](https://skills.sh/supabase/agent-skills/supabase) | `supabase/agent-skills` | 301,093 | 2,668 | warn | already-selected |
+| 4 | [vercel-react-view-transitions](https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions) | `vercel-labs/agent-skills` | 139,215 | 31,773 | pass | already-selected |
+| 5 | [vercel-optimize](https://skills.sh/vercel-labs/agent-skills/vercel-optimize) | `vercel-labs/agent-skills` | 86,615 | 31,773 | unknown | already-selected |
+| 6 | [three](https://skills.sh/heygen-com/hyperframes/three) | `heygen-com/hyperframes` | 71,632 | 54,836 | unknown | already-selected |
+| 7 | [fastify-best-practices](https://skills.sh/mcollina/skills/fastify-best-practices) | `mcollina/skills` | 61,583 | 1,946 | unknown | already-selected |
+| 8 | [gsap-react](https://skills.sh/greensock/gsap-skills/gsap-react) | `greensock/gsap-skills` | 54,402 | 15,841 | pass | already-selected |
+| 9 | [clerk-nextjs-patterns](https://skills.sh/clerk/skills/clerk-nextjs-patterns) | `clerk/skills` | 48,246 | 83 | unknown | stars-below-threshold |
+| 10 | [gws-calendar-agenda](https://skills.sh/googleworkspace/cli/gws-calendar-agenda) | `googleworkspace/cli` | 47,112 | 31,218 | unknown | 本周候选 |
 
 ### 设计 / UI
 
@@ -101,16 +101,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [grill-me](https://skills.sh/mattpocock/skills/grill-me) | `mattpocock/skills` | 1,250,107 | 272,236 | unknown | already-selected |
-| 2 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 936,010 | 179,040 | pass | already-selected |
-| 3 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 679,942 | 31,736 | warn | already-selected |
-| 4 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 646,113 | 0 | unknown | stars-below-threshold |
-| 5 | [design-taste-frontend](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend) | `leonxlnx/taste-skill` | 538,332 | 91,302 | pass | already-selected |
-| 6 | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | `designed-by-ai/skills` | 517,758 | 6 | unknown | stars-below-threshold |
-| 7 | [high-end-visual-design](https://skills.sh/leonxlnx/taste-skill/high-end-visual-design) | `leonxlnx/taste-skill` | 393,186 | 91,302 | unknown | already-selected |
-| 8 | [brainstorming](https://skills.sh/obra/superpowers/brainstorming) | `obra/superpowers` | 381,120 | 293,070 | unknown | 本周候选 |
-| 9 | [ui-ux-pro-max](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | `nextlevelbuilder/ui-ux-pro-max-skill` | 375,918 | 131,689 | pass |  |
-| 10 | [minimalist-ui](https://skills.sh/leonxlnx/taste-skill/minimalist-ui) | `leonxlnx/taste-skill` | 362,256 | 91,302 | pass |  |
+| 1 | [grill-me](https://skills.sh/mattpocock/skills/grill-me) | `mattpocock/skills` | 1,258,009 | 273,137 | unknown | already-selected |
+| 2 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 940,095 | 179,211 | pass | already-selected |
+| 3 | [web-design-guidelines](https://skills.sh/vercel-labs/agent-skills/web-design-guidelines) | `vercel-labs/agent-skills` | 686,259 | 31,773 | warn | already-selected |
+| 4 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 648,607 | 0 | unknown | stars-below-threshold |
+| 5 | [design-taste-frontend](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend) | `leonxlnx/taste-skill` | 543,269 | 91,588 | pass | already-selected |
+| 6 | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | `designed-by-ai/skills` | 536,457 | 7 | unknown | stars-below-threshold |
+| 7 | [high-end-visual-design](https://skills.sh/leonxlnx/taste-skill/high-end-visual-design) | `leonxlnx/taste-skill` | 396,577 | 91,588 | unknown | already-selected |
+| 8 | [brainstorming](https://skills.sh/obra/superpowers/brainstorming) | `obra/superpowers` | 382,175 | 293,530 | unknown | 本周候选 |
+| 9 | [ui-ux-pro-max](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | `nextlevelbuilder/ui-ux-pro-max-skill` | 377,360 | 132,084 | unknown |  |
+| 10 | [minimalist-ui](https://skills.sh/leonxlnx/taste-skill/minimalist-ui) | `leonxlnx/taste-skill` | 365,624 | 91,588 | pass |  |
 
 ### UX
 
@@ -118,16 +118,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | `vercel-labs/skills` | 3,627,322 | 32,798 | unknown | already-selected |
-| 2 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 936,010 | 179,040 | pass | already-selected |
-| 3 | [teach](https://skills.sh/mattpocock/skills/teach) | `mattpocock/skills` | 728,743 | 272,236 | unknown | 本周候选 |
-| 4 | [lark-okr](https://skills.sh/open.feishu.cn/lark-okr) | `open.feishu.cn` | 715,918 | 0 | unknown |  |
-| 5 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 646,113 | 0 | unknown |  |
-| 6 | [azure-kusto](https://skills.sh/microsoft/azure-skills/azure-kusto) | `microsoft/azure-skills` | 608,322 | 1,513 | unknown |  |
-| 7 | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | `heygen-com/hyperframes` | 603,924 | 54,306 | unknown |  |
-| 8 | [design-mobile-apps](https://skills.sh/designed-by-ai/skills/design-mobile-apps) | `designed-by-ai/skills` | 517,758 | 6 | unknown |  |
-| 9 | [high-end-visual-design](https://skills.sh/leonxlnx/taste-skill/high-end-visual-design) | `leonxlnx/taste-skill` | 393,186 | 91,302 | unknown |  |
-| 10 | [lark-okr](https://skills.sh/larksuite/cli/lark-okr) | `larksuite/cli` | 388,072 | 17,505 | unknown |  |
+| 1 | [frontend-design](https://skills.sh/anthropics/skills/frontend-design) | `anthropics/skills` | 940,095 | 179,211 | pass | already-selected |
+| 2 | [teach](https://skills.sh/mattpocock/skills/teach) | `mattpocock/skills` | 734,095 | 273,137 | unknown | 本周候选 |
+| 3 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 648,607 | 0 | unknown |  |
+| 4 | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | `heygen-com/hyperframes` | 616,893 | 54,836 | unknown |  |
+| 5 | [high-end-visual-design](https://skills.sh/leonxlnx/taste-skill/high-end-visual-design) | `leonxlnx/taste-skill` | 396,577 | 91,588 | unknown |  |
+| 6 | [brainstorming](https://skills.sh/obra/superpowers/brainstorming) | `obra/superpowers` | 382,175 | 293,530 | unknown |  |
+| 7 | [ui-ux-pro-max](https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max) | `nextlevelbuilder/ui-ux-pro-max-skill` | 377,360 | 132,084 | unknown |  |
+| 8 | [minimalist-ui](https://skills.sh/leonxlnx/taste-skill/minimalist-ui) | `leonxlnx/taste-skill` | 365,624 | 91,588 | pass |  |
+| 9 | [stitch-design-taste](https://skills.sh/leonxlnx/taste-skill/stitch-design-taste) | `leonxlnx/taste-skill` | 339,745 | 91,588 | unknown |  |
+| 10 | [emil-design-eng](https://skills.sh/emilkowalski/skills/emil-design-eng) | `emilkowalski/skills` | 311,341 | 42,513 | unknown |  |
 
 ### 移动端
 
@@ -135,16 +135,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [lark-im](https://skills.sh/open.feishu.cn/lark-im) | `open.feishu.cn` | 736,690 | 0 | unknown | already-selected |
-| 2 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 646,113 | 0 | unknown | stars-below-threshold |
-| 3 | [lark-im](https://skills.sh/larksuite/cli/lark-im) | `larksuite/cli` | 456,814 | 17,505 | unknown | already-selected |
-| 4 | [imagegen-frontend-mobile](https://skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile) | `leonxlnx/taste-skill` | 315,937 | 91,302 | unknown | 本周候选 |
-| 5 | [lark-apps](https://skills.sh/larksuite/cli/lark-apps) | `larksuite/cli` | 299,201 | 17,505 | warn |  |
-| 6 | [vercel-react-native-skills](https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills) | `vercel-labs/agent-skills` | 226,046 | 31,736 | unknown |  |
-| 7 | [firebase-data-connect](https://skills.sh/firebase/agent-skills/firebase-data-connect) | `firebase/agent-skills` | 155,331 | 457 | unknown |  |
-| 8 | [ios-design](https://skills.sh/uizze.sh/ios-design) | `uizze.sh` | 150,092 | 0 | unknown |  |
-| 9 | [azure-app-onboard](https://skills.sh/microsoft/azure-skills/azure-app-onboard) | `microsoft/azure-skills` | 126,701 | 1,513 | unknown |  |
-| 10 | [cloudbase](https://skills.sh/tencentcloudbase/cloudbase-skills/cloudbase) | `tencentcloudbase/cloudbase-skills` | 11,994 | 34 | blocked |  |
+| 1 | [lark-im](https://skills.sh/open.feishu.cn/lark-im) | `open.feishu.cn` | 739,182 | 0 | unknown | already-selected |
+| 2 | [lark-apps](https://skills.sh/open.feishu.cn/lark-apps) | `open.feishu.cn` | 648,607 | 0 | unknown | stars-below-threshold |
+| 3 | [lark-im](https://skills.sh/larksuite/cli/lark-im) | `larksuite/cli` | 457,500 | 17,517 | warn | already-selected |
+| 4 | [imagegen-frontend-mobile](https://skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile) | `leonxlnx/taste-skill` | 318,920 | 91,588 | pass | 本周候选 |
+| 5 | [lark-apps](https://skills.sh/larksuite/cli/lark-apps) | `larksuite/cli` | 299,878 | 17,517 | warn |  |
+| 6 | [vercel-react-native-skills](https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills) | `vercel-labs/agent-skills` | 228,175 | 31,773 | warn |  |
+| 7 | [firebase-data-connect](https://skills.sh/firebase/agent-skills/firebase-data-connect) | `firebase/agent-skills` | 155,895 | 461 | blocked |  |
+| 8 | [ios-design](https://skills.sh/uizze.sh/ios-design) | `uizze.sh` | 150,160 | 0 | unknown |  |
+| 9 | [azure-app-onboard](https://skills.sh/microsoft/azure-skills/azure-app-onboard) | `microsoft/azure-skills` | 129,038 | 1,517 | pass |  |
+| 10 | [cloudbase](https://skills.sh/tencentcloudbase/cloudbase-skills/cloudbase) | `tencentcloudbase/cloudbase-skills` | 12,021 | 34 | blocked |  |
 
 ### Agent 工作流
 
@@ -152,16 +152,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | `vercel-labs/skills` | 3,627,322 | 32,798 | unknown | already-selected |
-| 2 | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | `vercel-labs/agent-browser` | 900,812 | 43,381 | unknown | already-selected |
-| 3 | [handoff](https://skills.sh/mattpocock/skills/handoff) | `mattpocock/skills` | 889,678 | 272,236 | unknown | already-selected |
-| 4 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 754,745 | 31,736 | pass | already-selected |
-| 5 | [lark-shared](https://skills.sh/open.feishu.cn/lark-shared) | `open.feishu.cn` | 736,940 | 0 | unknown | stars-below-threshold |
-| 6 | [lark-task](https://skills.sh/open.feishu.cn/lark-task) | `open.feishu.cn` | 735,455 | 0 | unknown | stars-below-threshold |
-| 7 | [lark-vc-agent](https://skills.sh/open.feishu.cn/lark-vc-agent) | `open.feishu.cn` | 679,078 | 0 | unknown | stars-below-threshold |
-| 8 | [code-review](https://skills.sh/mattpocock/skills/code-review) | `mattpocock/skills` | 638,005 | 272,236 | unknown | 本周候选 |
-| 9 | [microsoft-foundry](https://skills.sh/microsoft/azure-skills/microsoft-foundry) | `microsoft/azure-skills` | 620,534 | 1,513 | unknown |  |
-| 10 | [azure-ai](https://skills.sh/microsoft/azure-skills/azure-ai) | `microsoft/azure-skills` | 610,507 | 1,513 | unknown |  |
+| 1 | [find-skills](https://skills.sh/vercel-labs/skills/find-skills) | `vercel-labs/skills` | 3,644,287 | 32,869 | warn | already-selected |
+| 2 | [agent-browser](https://skills.sh/vercel-labs/agent-browser/agent-browser) | `vercel-labs/agent-browser` | 917,501 | 43,417 | blocked | already-selected |
+| 3 | [handoff](https://skills.sh/mattpocock/skills/handoff) | `mattpocock/skills` | 895,432 | 273,137 | pass | already-selected |
+| 4 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 760,171 | 31,773 | pass | already-selected |
+| 5 | [lark-shared](https://skills.sh/open.feishu.cn/lark-shared) | `open.feishu.cn` | 739,433 | 0 | unknown | stars-below-threshold |
+| 6 | [lark-task](https://skills.sh/open.feishu.cn/lark-task) | `open.feishu.cn` | 737,936 | 0 | unknown | stars-below-threshold |
+| 7 | [lark-vc-agent](https://skills.sh/open.feishu.cn/lark-vc-agent) | `open.feishu.cn` | 681,511 | 0 | unknown | stars-below-threshold |
+| 8 | [code-review](https://skills.sh/mattpocock/skills/code-review) | `mattpocock/skills` | 644,277 | 273,137 | blocked | security-audit-blocked |
+| 9 | [microsoft-foundry](https://skills.sh/microsoft/azure-skills/microsoft-foundry) | `microsoft/azure-skills` | 622,995 | 1,517 | warn | 本周候选 |
+| 10 | [media-use](https://skills.sh/heygen-com/hyperframes/media-use) | `heygen-com/hyperframes` | 616,893 | 54,836 | pass |  |
 
 ### 数据库
 
@@ -169,16 +169,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [supabase-postgres-best-practices](https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices) | `supabase/agent-skills` | 422,643 | 2,667 | pass | already-selected |
-| 2 | [prisma-database-setup](https://skills.sh/prisma/skills/prisma-database-setup) | `prisma/skills` | 323,364 | 66 | pass | stars-below-threshold |
-| 3 | [prisma-client-api](https://skills.sh/prisma/skills/prisma-client-api) | `prisma/skills` | 323,046 | 66 | pass | stars-below-threshold |
-| 4 | [prisma-cli](https://skills.sh/prisma/skills/prisma-cli) | `prisma/skills` | 320,611 | 66 | pass | stars-below-threshold |
-| 5 | [prisma-postgres](https://skills.sh/prisma/skills/prisma-postgres) | `prisma/skills` | 315,999 | 66 | warn | stars-below-threshold |
-| 6 | [prisma-driver-adapter-implementation](https://skills.sh/prisma/skills/prisma-driver-adapter-implementation) | `prisma/skills` | 310,978 | 66 | warn | stars-below-threshold |
-| 7 | [prisma-upgrade-v7](https://skills.sh/prisma/skills/prisma-upgrade-v7) | `prisma/skills` | 310,707 | 66 | warn | stars-below-threshold |
-| 8 | [prisma-postgres-setup](https://skills.sh/prisma/skills/prisma-postgres-setup) | `prisma/skills` | 310,304 | 66 | pass | stars-below-threshold |
-| 9 | [prisma-compute](https://skills.sh/prisma/skills/prisma-compute) | `prisma/skills` | 305,969 | 66 | pass | stars-below-threshold |
-| 10 | [prisma-mongodb-upgrade](https://skills.sh/prisma/skills/prisma-mongodb-upgrade) | `prisma/skills` | 304,574 | 66 | pass | stars-below-threshold |
+| 1 | [supabase-postgres-best-practices](https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices) | `supabase/agent-skills` | 424,129 | 2,668 | pass | already-selected |
+| 2 | [prisma-database-setup](https://skills.sh/prisma/skills/prisma-database-setup) | `prisma/skills` | 326,238 | 66 | pass | stars-below-threshold |
+| 3 | [prisma-client-api](https://skills.sh/prisma/skills/prisma-client-api) | `prisma/skills` | 325,928 | 66 | pass | stars-below-threshold |
+| 4 | [prisma-cli](https://skills.sh/prisma/skills/prisma-cli) | `prisma/skills` | 323,483 | 66 | pass | stars-below-threshold |
+| 5 | [prisma-postgres](https://skills.sh/prisma/skills/prisma-postgres) | `prisma/skills` | 318,829 | 66 | warn | stars-below-threshold |
+| 6 | [prisma-driver-adapter-implementation](https://skills.sh/prisma/skills/prisma-driver-adapter-implementation) | `prisma/skills` | 313,793 | 66 | warn | stars-below-threshold |
+| 7 | [prisma-upgrade-v7](https://skills.sh/prisma/skills/prisma-upgrade-v7) | `prisma/skills` | 313,517 | 66 | warn | stars-below-threshold |
+| 8 | [prisma-postgres-setup](https://skills.sh/prisma/skills/prisma-postgres-setup) | `prisma/skills` | 313,131 | 66 | pass | stars-below-threshold |
+| 9 | [prisma-compute](https://skills.sh/prisma/skills/prisma-compute) | `prisma/skills` | 308,773 | 66 | pass | stars-below-threshold |
+| 10 | [prisma-mongodb-upgrade](https://skills.sh/prisma/skills/prisma-mongodb-upgrade) | `prisma/skills` | 307,378 | 66 | pass | stars-below-threshold |
 
 ### 测试
 
@@ -186,16 +186,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [tdd](https://skills.sh/mattpocock/skills/tdd) | `mattpocock/skills` | 985,251 | 272,236 | pass | already-selected |
-| 2 | [writing-for-agents](https://skills.sh/mattpocock/skills/writing-for-agents) | `mattpocock/skills` | 334,373 | 272,236 | pass | already-selected |
-| 3 | [finishing-a-development-branch](https://skills.sh/obra/superpowers/finishing-a-development-branch) | `obra/superpowers` | 198,708 | 293,070 | pass | 本周候选 |
-| 4 | [playwright-cli](https://skills.sh/microsoft/playwright-cli/playwright-cli) | `microsoft/playwright-cli` | 169,604 | 13,682 | warn |  |
-| 5 | [webapp-testing](https://skills.sh/anthropics/skills/webapp-testing) | `anthropics/skills` | 166,630 | 179,040 | warn |  |
-| 6 | [playwright-best-practices](https://skills.sh/currents-dev/playwright-best-practices-skill/playwright-best-practices) | `currents-dev/playwright-best-practices-skill` | 87,847 | 386 | blocked |  |
-| 7 | [writing-guidelines](https://skills.sh/vercel-labs/agent-skills/writing-guidelines) | `vercel-labs/agent-skills` | 79,639 | 31,736 | warn |  |
-| 8 | [playwright-stealth-verify](https://skills.sh/liarjsdev/liarjs-skills/playwright-stealth-verify) | `liarjsdev/liarjs-skills` | 70,448 | 455 | pass |  |
-| 9 | [test-driven-development](https://skills.sh/addyosmani/agent-skills/test-driven-development) | `addyosmani/agent-skills` | 43,077 | 99,978 | warn |  |
-| 10 | [golang-testing](https://skills.sh/samber/cc-skills-golang/golang-testing) | `samber/cc-skills-golang` | 42,272 | 3,362 | pass |  |
+| 1 | [tdd](https://skills.sh/mattpocock/skills/tdd) | `mattpocock/skills` | 992,620 | 273,137 | pass | already-selected |
+| 2 | [writing-for-agents](https://skills.sh/mattpocock/skills/writing-for-agents) | `mattpocock/skills` | 341,391 | 273,137 | pass | already-selected |
+| 3 | [finishing-a-development-branch](https://skills.sh/obra/superpowers/finishing-a-development-branch) | `obra/superpowers` | 199,627 | 293,531 | pass | 本周候选 |
+| 4 | [playwright-cli](https://skills.sh/microsoft/playwright-cli/playwright-cli) | `microsoft/playwright-cli` | 170,688 | 13,698 | warn |  |
+| 5 | [webapp-testing](https://skills.sh/anthropics/skills/webapp-testing) | `anthropics/skills` | 167,743 | 179,211 | warn |  |
+| 6 | [playwright-best-practices](https://skills.sh/currents-dev/playwright-best-practices-skill/playwright-best-practices) | `currents-dev/playwright-best-practices-skill` | 88,427 | 385 | blocked |  |
+| 7 | [writing-guidelines](https://skills.sh/vercel-labs/agent-skills/writing-guidelines) | `vercel-labs/agent-skills` | 81,594 | 31,773 | warn |  |
+| 8 | [playwright-stealth-verify](https://skills.sh/liarjsdev/liarjs-skills/playwright-stealth-verify) | `liarjsdev/liarjs-skills` | 71,628 | 499 | pass |  |
+| 9 | [test-driven-development](https://skills.sh/addyosmani/agent-skills/test-driven-development) | `addyosmani/agent-skills` | 43,682 | 100,193 | unknown |  |
+| 10 | [golang-testing](https://skills.sh/samber/cc-skills-golang/golang-testing) | `samber/cc-skills-golang` | 42,454 | 3,369 | unknown |  |
 
 ### 后端 / API
 
@@ -203,16 +203,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 754,745 | 31,736 | pass | already-selected |
-| 2 | [azure-prepare](https://skills.sh/microsoft/azure-skills/azure-prepare) | `microsoft/azure-skills` | 610,736 | 1,513 | warn | already-selected |
-| 3 | [azure-aigateway](https://skills.sh/microsoft/azure-skills/azure-aigateway) | `microsoft/azure-skills` | 608,431 | 1,513 | warn | 本周候选 |
-| 4 | [design-taste-frontend-v1](https://skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1) | `leonxlnx/taste-skill` | 273,081 | 91,302 | pass |  |
-| 5 | [vercel-react-native-skills](https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills) | `vercel-labs/agent-skills` | 226,046 | 31,736 | warn |  |
-| 6 | [azure-app-onboard](https://skills.sh/microsoft/azure-skills/azure-app-onboard) | `microsoft/azure-skills` | 126,701 | 1,513 | pass |  |
-| 7 | [firebase-ai-logic-basics](https://skills.sh/firebase/agent-skills/firebase-ai-logic-basics) | `firebase/agent-skills` | 122,180 | 457 | pass |  |
-| 8 | [vercel-optimize](https://skills.sh/vercel-labs/agent-skills/vercel-optimize) | `vercel-labs/agent-skills` | 84,720 | 31,736 | pass |  |
-| 9 | [fastify-best-practices](https://skills.sh/mcollina/skills/fastify-best-practices) | `mcollina/skills` | 60,566 | 1,943 | warn |  |
-| 10 | [mastra](https://skills.sh/mastra-ai/skills/mastra) | `mastra-ai/skills` | 60,368 | 95 | warn |  |
+| 1 | [vercel-react-best-practices](https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices) | `vercel-labs/agent-skills` | 760,171 | 31,773 | pass | already-selected |
+| 2 | [microsoft-foundry](https://skills.sh/microsoft/azure-skills/microsoft-foundry) | `microsoft/azure-skills` | 622,995 | 1,517 | warn | 本周已由其他分类选中 |
+| 3 | [azure-prepare](https://skills.sh/microsoft/azure-skills/azure-prepare) | `microsoft/azure-skills` | 613,125 | 1,517 | unknown | already-selected |
+| 4 | [azure-aigateway](https://skills.sh/microsoft/azure-skills/azure-aigateway) | `microsoft/azure-skills` | 610,817 | 1,517 | unknown | 本周候选 |
+| 5 | [azure-upgrade](https://skills.sh/microsoft/azure-skills/azure-upgrade) | `microsoft/azure-skills` | 472,551 | 1,517 | unknown |  |
+| 6 | [supabase](https://skills.sh/supabase/agent-skills/supabase) | `supabase/agent-skills` | 301,093 | 2,668 | warn |  |
+| 7 | [vercel-react-native-skills](https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills) | `vercel-labs/agent-skills` | 228,175 | 31,773 | warn |  |
+| 8 | [azure-app-onboard](https://skills.sh/microsoft/azure-skills/azure-app-onboard) | `microsoft/azure-skills` | 129,038 | 1,517 | pass |  |
+| 9 | [azure-app-onboard-prereq](https://skills.sh/microsoft/azure-skills/azure-app-onboard-prereq) | `microsoft/azure-skills` | 128,929 | 1,517 | unknown |  |
+| 10 | [firebase-ai-logic-basics](https://skills.sh/firebase/agent-skills/firebase-ai-logic-basics) | `firebase/agent-skills` | 122,739 | 461 | unknown |  |
 
 ### Git / 交付
 
@@ -220,16 +220,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [azure-prepare](https://skills.sh/microsoft/azure-skills/azure-prepare) | `microsoft/azure-skills` | 610,736 | 1,513 | warn | already-selected |
-| 2 | [repo-intake-and-plan](https://skills.sh/lllllllama/rigorpilot-skills/repo-intake-and-plan) | `lllllllama/rigorpilot-skills` | 450,186 | 496 | unknown | already-selected |
-| 3 | [minimal-run-and-audit](https://skills.sh/lllllllama/rigorpilot-skills/minimal-run-and-audit) | `lllllllama/rigorpilot-skills` | 450,102 | 496 | unknown | 本周候选 |
-| 4 | [azure-hosted-copilot-sdk](https://skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk) | `microsoft/azure-skills` | 443,555 | 1,513 | unknown |  |
-| 5 | [git-guardrails-claude-code](https://skills.sh/mattpocock/skills/git-guardrails-claude-code) | `mattpocock/skills` | 411,974 | 272,236 | unknown |  |
-| 6 | [setup-pre-commit](https://skills.sh/mattpocock/skills/setup-pre-commit) | `mattpocock/skills` | 402,688 | 272,236 | unknown |  |
-| 7 | [to-issues](https://skills.sh/mattpocock/skills/to-issues) | `mattpocock/skills` | 355,428 | 272,236 | unknown |  |
-| 8 | [product-launch-video](https://skills.sh/heygen-com/hyperframes/product-launch-video) | `heygen-com/hyperframes` | 327,725 | 54,306 | unknown |  |
-| 9 | [analyze-project](https://skills.sh/lllllllama/rigorpilot-skills/analyze-project) | `lllllllama/rigorpilot-skills` | 311,125 | 496 | unknown |  |
-| 10 | [github-ops](https://skills.sh/affaan-m/ecc/github-ops) | `affaan-m/ecc` | 7,698 | 269,716 | unknown |  |
+| 1 | [to-spec](https://skills.sh/mattpocock/skills/to-spec) | `mattpocock/skills` | 587,014 | 273,137 | unknown | 本周候选 |
+| 2 | [to-tickets](https://skills.sh/mattpocock/skills/to-tickets) | `mattpocock/skills` | 576,293 | 273,137 | unknown |  |
+| 3 | [repo-intake-and-plan](https://skills.sh/lllllllama/rigorpilot-skills/repo-intake-and-plan) | `lllllllama/rigorpilot-skills` | 450,196 | 496 | unknown |  |
+| 4 | [minimal-run-and-audit](https://skills.sh/lllllllama/rigorpilot-skills/minimal-run-and-audit) | `lllllllama/rigorpilot-skills` | 450,115 | 496 | unknown |  |
+| 5 | [azure-hosted-copilot-sdk](https://skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk) | `microsoft/azure-skills` | 443,688 | 1,517 | unknown |  |
+| 6 | [git-guardrails-claude-code](https://skills.sh/mattpocock/skills/git-guardrails-claude-code) | `mattpocock/skills` | 415,802 | 273,137 | unknown |  |
+| 7 | [setup-pre-commit](https://skills.sh/mattpocock/skills/setup-pre-commit) | `mattpocock/skills` | 406,095 | 273,137 | unknown |  |
+| 8 | [to-prd](https://skills.sh/mattpocock/skills/to-prd) | `mattpocock/skills` | 368,598 | 273,137 | unknown |  |
+| 9 | [to-issues](https://skills.sh/mattpocock/skills/to-issues) | `mattpocock/skills` | 355,507 | 273,137 | unknown |  |
+| 10 | [product-launch-video](https://skills.sh/heygen-com/hyperframes/product-launch-video) | `heygen-com/hyperframes` | 333,039 | 54,836 | unknown |  |
 
 ### 3D / GPU
 
@@ -237,16 +237,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [hyperframes-animation](https://skills.sh/heygen-com/hyperframes/hyperframes-animation) | `heygen-com/hyperframes` | 582,982 | 54,306 | unknown | already-selected |
-| 2 | [anti-detect-browser](https://skills.sh/antibrow/anti-detect-browser-skills/anti-detect-browser) | `antibrow/anti-detect-browser-skills` | 104,888 | 694 | unknown | already-selected |
-| 3 | [algorithmic-art](https://skills.sh/anthropics/skills/algorithmic-art) | `anthropics/skills` | 83,487 | 179,040 | unknown | 本周候选 |
-| 4 | [animejs](https://skills.sh/heygen-com/hyperframes/animejs) | `heygen-com/hyperframes` | 72,341 | 54,306 | unknown |  |
-| 5 | [three](https://skills.sh/heygen-com/hyperframes/three) | `heygen-com/hyperframes` | 71,610 | 54,306 | unknown |  |
-| 6 | [browser-fingerprint-audit](https://skills.sh/liarjsdev/liarjs-skills/browser-fingerprint-audit) | `liarjsdev/liarjs-skills` | 70,817 | 455 | unknown |  |
-| 7 | [playwright-stealth-verify](https://skills.sh/liarjsdev/liarjs-skills/playwright-stealth-verify) | `liarjsdev/liarjs-skills` | 70,448 | 455 | pass |  |
-| 8 | [gsap-core](https://skills.sh/greensock/gsap-skills/gsap-core) | `greensock/gsap-skills` | 60,941 | 15,819 | pass |  |
-| 9 | [developing-genkit-js](https://skills.sh/genkit-ai/skills/developing-genkit-js) | `genkit-ai/skills` | 58,359 | 32 | pass |  |
-| 10 | [gsap-performance](https://skills.sh/greensock/gsap-skills/gsap-performance) | `greensock/gsap-skills` | 56,521 | 15,819 | unknown |  |
+| 1 | [hyperframes-animation](https://skills.sh/heygen-com/hyperframes/hyperframes-animation) | `heygen-com/hyperframes` | 593,943 | 54,836 | unknown | already-selected |
+| 2 | [anti-detect-browser](https://skills.sh/antibrow/anti-detect-browser-skills/anti-detect-browser) | `antibrow/anti-detect-browser-skills` | 106,084 | 799 | unknown | already-selected |
+| 3 | [algorithmic-art](https://skills.sh/anthropics/skills/algorithmic-art) | `anthropics/skills` | 83,879 | 179,211 | unknown | 本周候选 |
+| 4 | [animejs](https://skills.sh/heygen-com/hyperframes/animejs) | `heygen-com/hyperframes` | 72,365 | 54,836 | unknown |  |
+| 5 | [browser-fingerprint-audit](https://skills.sh/liarjsdev/liarjs-skills/browser-fingerprint-audit) | `liarjsdev/liarjs-skills` | 71,996 | 499 | unknown |  |
+| 6 | [three](https://skills.sh/heygen-com/hyperframes/three) | `heygen-com/hyperframes` | 71,632 | 54,836 | unknown |  |
+| 7 | [playwright-stealth-verify](https://skills.sh/liarjsdev/liarjs-skills/playwright-stealth-verify) | `liarjsdev/liarjs-skills` | 71,628 | 499 | pass |  |
+| 8 | [gsap-core](https://skills.sh/greensock/gsap-skills/gsap-core) | `greensock/gsap-skills` | 61,384 | 15,841 | pass |  |
+| 9 | [developing-genkit-js](https://skills.sh/genkit-ai/skills/developing-genkit-js) | `genkit-ai/skills` | 58,432 | 32 | unknown |  |
+| 10 | [gsap-performance](https://skills.sh/greensock/gsap-skills/gsap-performance) | `greensock/gsap-skills` | 56,931 | 15,841 | unknown |  |
 
 ### 工程化
 
@@ -254,16 +254,16 @@
 
 | 排名 | Skill | Source | Installs | Stars | Audit | 结果 |
 | ---: | --- | --- | ---: | ---: | --- | --- |
-| 1 | [fastify-best-practices](https://skills.sh/mcollina/skills/fastify-best-practices) | `mcollina/skills` | 60,566 | 1,943 | warn | already-selected |
-| 2 | [vite](https://skills.sh/antfu/skills/vite) | `antfu/skills` | 36,712 | 5,930 | unknown | already-selected |
-| 3 | [vitepress](https://skills.sh/antfu/skills/vitepress) | `antfu/skills` | 11,515 | 5,930 | unknown | 本周候选 |
-| 4 | [asc-build-lifecycle](https://skills.sh/rorkai/app-store-connect-cli-skills/asc-build-lifecycle) | `rorkai/app-store-connect-cli-skills` | 6,904 | 1,043 | unknown |  |
-| 5 | [vite-patterns](https://skills.sh/affaan-m/ecc/vite-patterns) | `affaan-m/ecc` | 5,956 | 269,716 | unknown |  |
-| 6 | [angular-tooling](https://skills.sh/analogjs/angular-skills/angular-tooling) | `analogjs/angular-skills` | 5,119 | 591 | unknown |  |
-| 7 | [skill-forge](https://skills.sh/sanyuan0704/sanyuan-skills/skill-forge) | `sanyuan0704/sanyuan-skills` | 3,991 | 3,931 | unknown |  |
-| 8 | [orch-build-mvp](https://skills.sh/affaan-m/ecc/orch-build-mvp) | `affaan-m/ecc` | 3,818 | 269,716 | unknown |  |
-| 9 | [xcode-compilation-analyzer](https://skills.sh/avdlee/xcode-build-optimization-agent-skill/xcode-compilation-analyzer) | `avdlee/xcode-build-optimization-agent-skill` | 3,355 | 1,242 | unknown |  |
-| 10 | [principle-build-the-lever](https://skills.sh/cursor/plugins/principle-build-the-lever) | `cursor/plugins` | 2,867 | 9,014 | unknown |  |
+| 1 | [fastify-best-practices](https://skills.sh/mcollina/skills/fastify-best-practices) | `mcollina/skills` | 61,583 | 1,946 | warn | already-selected |
+| 2 | [vite](https://skills.sh/antfu/skills/vite) | `antfu/skills` | 36,893 | 5,930 | pass | already-selected |
+| 3 | [vitepress](https://skills.sh/antfu/skills/vitepress) | `antfu/skills` | 11,554 | 5,930 | pass | 本周候选 |
+| 4 | [asc-build-lifecycle](https://skills.sh/rorkai/app-store-connect-cli-skills/asc-build-lifecycle) | `rorkai/app-store-connect-cli-skills` | 6,916 | 1,045 | pass |  |
+| 5 | [vite-patterns](https://skills.sh/affaan-m/ecc/vite-patterns) | `affaan-m/ecc` | 5,992 | 270,285 | pass |  |
+| 6 | [angular-tooling](https://skills.sh/analogjs/angular-skills/angular-tooling) | `analogjs/angular-skills` | 5,127 | 591 | pass |  |
+| 7 | [skill-forge](https://skills.sh/sanyuan0704/sanyuan-skills/skill-forge) | `sanyuan0704/sanyuan-skills` | 3,995 | 3,932 | pass |  |
+| 8 | [orch-build-mvp](https://skills.sh/affaan-m/ecc/orch-build-mvp) | `affaan-m/ecc` | 3,838 | 270,285 | pass |  |
+| 9 | [xcode-compilation-analyzer](https://skills.sh/avdlee/xcode-build-optimization-agent-skill/xcode-compilation-analyzer) | `avdlee/xcode-build-optimization-agent-skill` | 3,362 | 1,242 | pass |  |
+| 10 | [principle-build-the-lever](https://skills.sh/cursor/plugins/principle-build-the-lever) | `cursor/plugins` | 2,948 | 9,200 | pass |  |
 
 ## Pack 同步说明
 
